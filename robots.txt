@@ -6,3 +6,5 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://jadenj-dotcom.github.io/sitemap.xml
